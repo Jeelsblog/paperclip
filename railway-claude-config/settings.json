@@ -1,0 +1,35 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://omniroute-prod.up.railway.app/v1",
+    "ANTHROPIC_AUTH_TOKEN": "sk-3979d92ccd02a76c-c0485e-630c004d",
+    "ANTHROPIC_API_KEY": "",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "Free Coding",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME": "Free Coding",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL_DESCRIPTION": "Good Free AI Models For Coding via OmniRoute",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "nemotron-series",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME": "Nemotron Series",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL_DESCRIPTION": "Nemotron Series via OmniRoute",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "north-mini-code-free",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME": "North Mini Code Free via OmniRoute",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL_DESCRIPTION": "OpenRouter Memotron 3 Nano Omni via OmniRoute",
+    "ANTHROPIC_CUSTOM_MODEL_OPTION": "auto/best-reasoning",
+    "ANTHROPIC_CUSTOM_MODEL_OPTION_NAME": "auto/best-reasoning",
+    "ANTHROPIC_CUSTOM_MODEL_OPTION_DESCRIPTION": "Best Reasoning Auto Via OmniRoute"
+  },
+  "model": "opus",
+  "statusLine": {
+    "type": "command",
+    "command": "node \"/home/jeel/.adspin/statusline.mjs\"",
+    "padding": 0
+  },
+  "spinnerVerbs": {
+    "mode": "replace",
+    "verbs": [
+      "Sign in here to start earning"
+    ]
+  },
+  "effortLevel": "medium",
+  "awaySummaryEnabled": false,
+  "theme": "dark",
+  "agentPushNotifEnabled": true
+}
